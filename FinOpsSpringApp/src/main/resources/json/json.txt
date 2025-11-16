@@ -1,0 +1,42 @@
+
+Add KYCDocs and link with the User
+POST : http://localhost:8085/hr/employee/1100/kycdocs
+RequestBody
+{
+     "adharNumber": "123654",
+     "panNumber": "741258"   
+}
+    
+================================================================================
+
+http://localhost:8085/emp/1100/profile
+Profile 
+{
+    
+        "education": "MCA",
+        "phoneNumber": 9654144814,
+        "email":"a@app.com",
+        "personalEmail":"a@gmail.com",
+        "fulladdress":"NewDelhi-123",
+        "dob":"11-10-1998",
+        "doj":"11-10-2019"
+}
+
+===========================================================================
+to link employee with project 
+
+http://localhost:8085/pm/project/link?pcode=700&ecode=1100
+
+====================================================================================
+To  
+Insert employee
+
+POST : http://localhost:8085/hr/employee
+ 
+{
+    "name":"mohan",
+    "password":"a",
+    "salary":20000,
+    "designation":"pm",
+    "techName":"manager"
+}
